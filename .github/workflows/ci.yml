@@ -24,7 +24,7 @@ jobs:
       - name: ShellCheck and shfmt
         run: make lint-shell
       - name: actionlint
-        uses: raven-actions/actionlint@3d39aea434753780c3b3d4a1a31c854b4dbf49d7 # v2.2.0
+        uses: raven-actions/actionlint@b2c081142d48083ced1b35912160cab58b91b816 # v2.3.0
 
   config:
     name: Config (compose.yaml, Traefik static configuration)
@@ -51,6 +51,6 @@ jobs:
     needs: [lint, config, test]
     runs-on: ubuntu-latest
     steps:
-      - uses: freyr/.github/actions/ci-gate@631e66e10bce4839aec46f7e71ed36f6c8017b16 # v1.0.1
+      - uses: freyr/.github/actions/ci-gate@15c9dd46cb67814014bf54e4b55bbd663a2430a1 # v2.2.0
         with:
           results: ${{ join(needs.*.result, ' ') }}
