@@ -2,7 +2,7 @@ name: traefik
 
 services:
   traefik:
-    image: ${TRAEFIK_IMAGE:-traefik:v3.7}
+    image: ${TRAEFIK_IMAGE:-traefik:v3.8}
     container_name: ${PROXY_CONTAINER:-traefik}
     restart: unless-stopped
     # Static configuration. Kept as CLI flags so values from .env apply
